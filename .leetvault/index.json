@@ -3372,6 +3372,18 @@
       ],
       "folder": "2295-replace-elements-in-an-array",
       "updatedAt": 1796872203096
+    },
+    "1844-replace-all-digits-with-characters": {
+      "frontendId": "1844",
+      "slug": "replace-all-digits-with-characters",
+      "title": "Replace All Digits with Characters",
+      "difficulty": "Easy",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "1844-replace-all-digits-with-characters",
+      "updatedAt": 1797151132624
     }
   }
 }
