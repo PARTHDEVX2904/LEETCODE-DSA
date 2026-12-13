@@ -2,7 +2,7 @@
 
 > Accepted LeetCode solutions, auto-synced by [LeetVault](https://github.com/PARTHDEVX2904/LEETCODE-DSA).
 
-**281 problems solved.**
+**282 problems solved.**
 
 | # | Problem | Difficulty | Topics | Languages |
 |---|---------|------------|--------|-----------|
@@ -196,6 +196,7 @@
 | 1661 | [Average Time of Process per Machine](1661-average-time-of-process-per-machine/) | Easy |  | mysql |
 | 1683 | [Invalid Tweets](1683-invalid-tweets/) | Easy |  | mysql |
 | 1757 | [Recyclable and Low Fat Products](1757-recyclable-and-low-fat-products/) | Easy |  | mysql |
+| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy |  | C++ |
 | 1922 | [Count Good Numbers](1922-count-good-numbers/) | Medium |  | C++ |
 | 1927 | [Sum Game](1927-sum-game/) | Medium |  | C++ |
 | 1934 | [Confirmation Rate](1934-confirmation-rate/) | Medium |  | mysql |
