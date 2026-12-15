@@ -3384,6 +3384,18 @@
       ],
       "folder": "1844-replace-all-digits-with-characters",
       "updatedAt": 1797151132624
+    },
+    "1992-find-all-groups-of-farmland": {
+      "frontendId": "1992",
+      "slug": "find-all-groups-of-farmland",
+      "title": "Find All Groups of Farmland",
+      "difficulty": "Medium",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "1992-find-all-groups-of-farmland",
+      "updatedAt": 1797323398769
     }
   }
 }
