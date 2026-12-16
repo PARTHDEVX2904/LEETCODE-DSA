@@ -3396,6 +3396,18 @@
       ],
       "folder": "1992-find-all-groups-of-farmland",
       "updatedAt": 1797323398769
+    },
+    "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+      "frontendId": "3738",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "difficulty": "Medium",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "updatedAt": 1797416345016
     }
   }
 }
