@@ -2,7 +2,7 @@
 
 > Accepted LeetCode solutions, auto-synced by [LeetVault](https://github.com/PARTHDEVX2904/LEETCODE-DSA).
 
-**283 problems solved.**
+**284 problems solved.**
 
 | # | Problem | Difficulty | Topics | Languages |
 |---|---------|------------|--------|-----------|
@@ -251,6 +251,7 @@
 | 3731 | [Find Missing Elements](3731-find-missing-elements/) | Easy |  | C++ |
 | 3734 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |  | C++ |
 | 3736 | [Minimum Moves to Equal Array Elements III](3736-minimum-moves-to-equal-array-elements-iii/) | Easy |  | C++ |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |  | C++ |
 | 3760 | [Maximum Substrings With Distinct Start](3760-maximum-substrings-with-distinct-start/) | Medium |  | Python3 |
 | 3842 | [Toggle Light Bulbs](3842-toggle-light-bulbs/) | Easy |  | C++ |
 | 3870 | [Count Commas in Range](3870-count-commas-in-range/) | Easy |  | C++ |
