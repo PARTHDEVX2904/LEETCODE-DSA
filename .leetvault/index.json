@@ -3420,6 +3420,18 @@
       ],
       "folder": "3983-subsequence-after-one-replacement",
       "updatedAt": 1797501006726
+    },
+    "4139-longest-subsequence-with-prime-differences-i": {
+      "frontendId": "4139",
+      "slug": "longest-subsequence-with-prime-differences-i",
+      "title": "Longest Subsequence With Prime Differences I",
+      "difficulty": "Easy",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "4139-longest-subsequence-with-prime-differences-i",
+      "updatedAt": 1797503456630
     }
   }
 }
