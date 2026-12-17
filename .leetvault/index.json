@@ -3432,6 +3432,18 @@
       ],
       "folder": "4139-longest-subsequence-with-prime-differences-i",
       "updatedAt": 1797503456630
+    },
+    "4140-count-pairs-with-equal-digit-sum-and-index-gap": {
+      "frontendId": "4140",
+      "slug": "count-pairs-with-equal-digit-sum-and-index-gap",
+      "title": "Count Pairs With Equal Digit Sum and Index Gap",
+      "difficulty": "Medium",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "4140-count-pairs-with-equal-digit-sum-and-index-gap",
+      "updatedAt": 1797510711880
     }
   }
 }
