@@ -3408,6 +3408,18 @@
       ],
       "folder": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element",
       "updatedAt": 1797416345016
+    },
+    "3983-subsequence-after-one-replacement": {
+      "frontendId": "3983",
+      "slug": "subsequence-after-one-replacement",
+      "title": "Subsequence After One Replacement",
+      "difficulty": "Medium",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "3983-subsequence-after-one-replacement",
+      "updatedAt": 1797501006726
     }
   }
 }
