@@ -2,7 +2,7 @@
 
 > Accepted LeetCode solutions, auto-synced by [LeetVault](https://github.com/PARTHDEVX2904/LEETCODE-DSA).
 
-**286 problems solved.**
+**287 problems solved.**
 
 | # | Problem | Difficulty | Topics | Languages |
 |---|---------|------------|--------|-----------|
@@ -285,6 +285,7 @@
 | 4111 | [Count Consistent Subarrays I](4111-count-consistent-subarrays-i/) | Easy |  | C++ |
 | 4120 | [Count Dominant Elements](4120-count-dominant-elements/) | Easy |  | C++ |
 | 4139 | [Longest Subsequence With Prime Differences I](4139-longest-subsequence-with-prime-differences-i/) | Easy |  | C++ |
+| 4140 | [Count Pairs With Equal Digit Sum and Index Gap](4140-count-pairs-with-equal-digit-sum-and-index-gap/) | Medium |  | C++ |
 | 101099 | [Aggregate Two Time Series](101099-aggregate-two-time-series/) | Medium |  | C++ |
 | 101114 | [Largest Integer With Given Digit Sum](101114-largest-integer-with-given-digit-sum/) | Easy |  | C++ |
 | 101127 | [Lexicographically Largest String After Pair Transformations](101127-lexicographically-largest-string-after-pair-transformations/) | Medium |  | C++ |
