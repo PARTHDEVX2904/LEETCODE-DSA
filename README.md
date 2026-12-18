@@ -2,7 +2,7 @@
 
 > Accepted LeetCode solutions, auto-synced by [LeetVault](https://github.com/PARTHDEVX2904/LEETCODE-DSA).
 
-**287 problems solved.**
+**288 problems solved.**
 
 | # | Problem | Difficulty | Topics | Languages |
 |---|---------|------------|--------|-----------|
@@ -284,6 +284,7 @@
 | 4070 | [Minimum Rotations to Dial a Number I](4070-minimum-rotations-to-dial-a-number-i/) | Easy |  | C++ |
 | 4111 | [Count Consistent Subarrays I](4111-count-consistent-subarrays-i/) | Easy |  | C++ |
 | 4120 | [Count Dominant Elements](4120-count-dominant-elements/) | Easy |  | C++ |
+| 4134 | [K-Step Array Simulation](4134-k-step-array-simulation/) | Easy |  | C++ |
 | 4139 | [Longest Subsequence With Prime Differences I](4139-longest-subsequence-with-prime-differences-i/) | Easy |  | C++ |
 | 4140 | [Count Pairs With Equal Digit Sum and Index Gap](4140-count-pairs-with-equal-digit-sum-and-index-gap/) | Medium |  | C++ |
 | 101099 | [Aggregate Two Time Series](101099-aggregate-two-time-series/) | Medium |  | C++ |
