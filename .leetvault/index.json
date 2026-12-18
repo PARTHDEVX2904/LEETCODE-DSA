@@ -3444,6 +3444,18 @@
       ],
       "folder": "4140-count-pairs-with-equal-digit-sum-and-index-gap",
       "updatedAt": 1797510711880
+    },
+    "4134-k-step-array-simulation": {
+      "frontendId": "4134",
+      "slug": "k-step-array-simulation",
+      "title": "K-Step Array Simulation",
+      "difficulty": "Easy",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "4134-k-step-array-simulation",
+      "updatedAt": 1797599348624
     }
   }
 }
