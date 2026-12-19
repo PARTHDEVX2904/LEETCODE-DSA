@@ -3456,6 +3456,18 @@
       ],
       "folder": "4134-k-step-array-simulation",
       "updatedAt": 1797599348624
+    },
+    "1961-check-if-string-is-a-prefix-of-array": {
+      "frontendId": "1961",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "title": "Check If String Is a Prefix of Array",
+      "difficulty": "Easy",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "1961-check-if-string-is-a-prefix-of-array",
+      "updatedAt": 1797680943111
     }
   }
 }
