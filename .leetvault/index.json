@@ -3468,6 +3468,18 @@
       ],
       "folder": "1961-check-if-string-is-a-prefix-of-array",
       "updatedAt": 1797680943111
+    },
+    "2053-kth-distinct-string-in-an-array": {
+      "frontendId": "2053",
+      "slug": "kth-distinct-string-in-an-array",
+      "title": "Kth Distinct String in an Array",
+      "difficulty": "Easy",
+      "topics": [],
+      "langs": [
+        "C++"
+      ],
+      "folder": "2053-kth-distinct-string-in-an-array",
+      "updatedAt": 1798608672784
     }
   }
 }
