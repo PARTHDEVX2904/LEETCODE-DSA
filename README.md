@@ -2,7 +2,7 @@
 
 > Accepted LeetCode solutions, auto-synced by [LeetVault](https://github.com/PARTHDEVX2904/LEETCODE-DSA).
 
-**289 problems solved.**
+**290 problems solved.**
 
 | # | Problem | Difficulty | Topics | Languages |
 |---|---------|------------|--------|-----------|
@@ -203,6 +203,7 @@
 | 1961 | [Check If String Is a Prefix of Array](1961-check-if-string-is-a-prefix-of-array/) | Easy |  | C++ |
 | 1976 | [Number of Ways to Arrive at Destination](1976-number-of-ways-to-arrive-at-destination/) | Medium |  | C++ |
 | 1992 | [Find All Groups of Farmland](1992-find-all-groups-of-farmland/) | Medium |  | C++ |
+| 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array/) | Easy |  | C++ |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |  | C++ |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | Easy |  | C++ |
 | 2091 | [Removing Minimum and Maximum From Array](2091-removing-minimum-and-maximum-from-array/) | Medium |  | C++ |
